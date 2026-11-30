@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attendance Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<header>
+  <div class="brand"><span class="logo">A</span><div><h1>Attendance Analyzer</h1><small>5 subjects · 60 classes each · 75% target</small></div></div>
+  <nav id="nav">
+    <button data-v="dash" class="on">Dashboard</button>
+    <button data-v="students">Students</button>
+    <button data-v="mark">Mark today</button>
+    <button data-v="advisor">Smart advisor</button>
+    <button data-v="rank">Ranking</button>
+  </nav>
+  <button class="cta" id="addBtn">+ Add student</button>
+</header>
+<main>
+  <section id="dash"></section><section id="students" hidden></section><section id="mark" hidden></section>
+  <section id="advisor" hidden></section><section id="rank" hidden></section>
+</main>
+<div class="modal" id="modal"><form id="form" class="glass" onsubmit="return false">
+  <h2>Add student</h2>
+  <label>Name <input id="fname" placeholder="e.g. Aimaan_Aqib" maxlength="29" autocomplete="off"></label>
+  <div class="grid5" id="fsubs"></div>
+  <div class="row"><button type="button" class="ghost" id="cancel">Cancel</button><button class="cta" id="save">Save student</button></div>
+</form></div>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

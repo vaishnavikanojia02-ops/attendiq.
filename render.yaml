@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: attendiq
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
